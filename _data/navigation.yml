@@ -1,0 +1,13 @@
+main:
+  - title: "about"
+    url: "/#about-me"
+  - title: "news"
+    url: "/#-News"
+  - title: "publications"
+    url: "/#-Publications"
+  - title: "educations"
+    url: "/#-Educations"
+  - title: "internships"
+    url: "/#-Internships"
+  - title: "awards"
+    url: "/#-Awards"
