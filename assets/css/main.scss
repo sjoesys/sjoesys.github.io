@@ -118,6 +118,12 @@ h1:before, .anchor:before {
 .paper-placeholder strong { font-size: 2rem; }
 .paper-placeholder small { opacity: .75; }
 
+/* Publications must remain readable even when reveal scripts are delayed or disabled. */
+.paper-box.fade-in-up {
+  opacity: 1;
+  transform: none;
+}
+
 .badge {
     padding-left: 0.8rem;
     padding-right: 0.8rem;
