@@ -92,7 +92,7 @@ Feel free to reach out if you would like to discuss research or explore potentia
 <span class="anchor" id="-Educations"></span>
 
 # <i class="fas fa-graduation-cap"></i> Educations
-- *2023.09 - Present*: B.Eng. candidate in Automation, **Beijing Institute of Technology**.
+- *2024.09 - Present*: B.Eng. candidate in Automation, **Beijing Institute of Technology**.
 
 <span class="anchor" id="-Internships"></span>
 
